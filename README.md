@@ -363,7 +363,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [bytes-rattle](https://github.com/jiayaoqijia/bytes-rattle) - Shared byte buffers with the interface of the `bytes` crate.
 - [byteorder-rattle](https://github.com/jiayaoqijia/byteorder-rattle) - Big-endian and little-endian numbers.
 - [leb128-rattle](https://github.com/jiayaoqijia/leb128-rattle) - Variable-length integers.
-- [rattle-mark](https://github.com/benelog/rattle-mark) - Library that renders CommonMark with GitHub's extensions to sanitized HTML through a single `render` function.
+- [rattle-mark](https://github.com/benelog/rattle-mark) - Library that renders CommonMark with GitHub's extensions through a single `render` function, proved to write only escaped text and tags from a list, and to end without a panic.
 
 ### Text and Unicode
 
