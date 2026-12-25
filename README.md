@@ -253,6 +253,7 @@ _Rattle ships with Bazel and nothing else. The community is filling in package m
 - [rattle-mutate](https://github.com/MacHatter1/rattle-mutate) - Mutation testing: shows which edits slip past the verifier.
 - [rattle-diff](https://github.com/MacHatter1/rattle-diff) - Reviews contract changes in a pull request.
 - [rattle-lens](https://github.com/MacHatter1/rattle-lens) - Map of functions, contracts, assumptions and proof dependencies.
+- [rattle-guard](https://github.com/Krshs90/rattle-guard) - Finds Rattle contracts that say too little and builds that skip proofs, and shows wrong answers that a contract would accept. It reads text and doesn't prove code.
 
 ### Migration and interop
 
